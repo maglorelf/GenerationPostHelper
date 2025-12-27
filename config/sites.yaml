@@ -1,0 +1,29 @@
+# Queries/temas para el artículo generado
+queries:
+  - "torneos y eventos de ajedrez próximas semanas Galicia"
+
+# Webs a scrapear (configura tus propias URLs y selectores CSS)
+sites:
+  - name: "Xadrez.gal"
+    url: "https://www.xadrez.gal"
+    selector: "article"
+
+  - name: "Club Ludo"
+    url: "https://www.clubludo.com/"
+    selector: ".post-body"
+
+  - name: "Xadrecistas"
+    url: "https://www.xadrecista.eu/"
+    selector: ".post-body"
+
+  - name: "Palaestra"
+    url: "https://www.palaestra.eu/"
+    selector: ".post-body"
+
+  - name: "Xadrez do Norte"
+    url: "https://www.xadrezdonorte.org/"
+    selector: ".post-body"
+
+  - name: "AGAX.net (torneos online)"
+    url: "https://www.agax.net/"
+    selector: ".post-body"
